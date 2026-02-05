@@ -1,0 +1,8 @@
+path: c:/Users/Dr.console/Desktop/FlowerTeddy/dataset
+train: train/images
+val: valid/images
+test: test/images
+
+names: 
+  0: flower
+  1: teddy bear

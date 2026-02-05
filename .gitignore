@@ -1,0 +1,5 @@
+*.pt
+/dataset
+/predictions
+/train-20260203T001312Z-3-001
+/valid-20260203T001535Z-3-001
